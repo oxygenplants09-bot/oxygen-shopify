@@ -1,0 +1,19 @@
+<article class="product-card">
+  <a href="{{ product.url }}">
+    <div class="product-media">
+      <img src="{{ product.featured_image | img_url: '720x720' }}" alt="{{ product.title }}" />
+      <div class="tag">Air Purifier</div>
+    </div>
+  </a>
+
+  <div class="product-info">
+    <a href="{{ product.url }}"><h3>{{ product.title }}</h3></a>
+    <p class="muted">{{ product.vendor }}</p>
+    <div class="price">{{ product.price | money }}</div>
+
+    <form method="post" action="/cart/add">
+      <input type="hidden" name="id" value="{{ product.variants.first.id }}">
+      <button type="submit" class="btn btn-primary">Add to cart</button>
+    </form>
+  </div>
+</article>

@@ -1,0 +1,26 @@
+<div class="container page contact-page">
+  <h1>Get in Touch</h1>
+  <p>Have a question about plant care, shipping, or want to say hi?</p>
+
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Email</h3>
+      <p>hello@oxygen.com</p>
+      <h3>Office</h3>
+      <p>123 Green Way, Eco City</p>
+    </div>
+
+    <div class="contact-form">
+      <!-- Shopify contact form uses the 'contact' template; this form will send mail to store contact email -->
+      <form method="post" action="/contact#contact_form" id="contact_form" accept-charset="UTF-8" class="contact-form">
+        <input type="hidden" name="form_type" value="contact" />
+        <input type="hidden" name="utf8" value="✓" />
+        <label>First name<input type="text" name="contact[first_name]"></label>
+        <label>Last name<input type="text" name="contact[last_name]"></label>
+        <label>Email<input type="email" name="contact[email]"></label>
+        <label>Message<textarea name="contact[body]"></textarea></label>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </div>
+</div>

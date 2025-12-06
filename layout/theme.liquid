@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="{{ request.locale }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{{ page_title }}</title>
+    <meta property="og:image" content="{{ 'opengraph.jpg' | asset_url }}" />
+    {{ 'theme.css' | asset_url | stylesheet_tag }}
+    {{ 'theme.js' | asset_url | script_tag }}
+    {{ content_for_header }}
+  </head>
+  <body class="site-body">
+    {% section 'header' %}
+    <main role="main">
+      {{ content_for_layout }}
+    </main>
+    {% section 'footer' %}
+    {{ content_for_footer }}
+  </body>
+</html>

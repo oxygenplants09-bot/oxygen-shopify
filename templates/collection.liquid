@@ -1,0 +1,12 @@
+<div class="container collection-page">
+  <h1>{{ collection.title }}</h1>
+  <p class="muted">{{ collection.description }}</p>
+
+  <div class="product-grid">
+    {% paginate collection.products by 24 %}
+      {% for product in collection.products %}
+        {% render 'product-card', product: product %}
+      {% endfor %}
+    {% endpaginate %}
+  </div>
+</div>

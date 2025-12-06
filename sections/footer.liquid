@@ -1,0 +1,50 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="/" class="brand">
+        <span class="brand-dot"></span> Oxygen
+      </a>
+      <p class="muted">Every plant you bring home helps clean the air we breathe.</p>
+    </div>
+
+    <div>
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="/collections/all">All Plants</a></li>
+        <li><a href="/collections/all?filter=new">New Arrivals</a></li>
+        <li><a href="/collections/all?filter=pet-friendly">Pet Friendly</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="/pages/about">Our Story</a></li>
+        <li><a href="/pages/contact">Contact</a></li>
+        <li><a href="/pages/shipping">Shipping & Returns</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Connect</h4>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Twitter">TW</a>
+      </div>
+      <p class="muted small">123 Green Way, Eco City<br />hello@oxygen.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© {{ 'now' | date: "%Y" }} Oxygen. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="/policies/privacy-policy">Privacy Policy</a>
+      <a href="/policies/terms-of-service">Terms</a>
+    </div>
+  </div>
+
+{% schema %}
+{ "name": "Footer", "settings": [] }
+{% endschema %}
+</footer>

@@ -1,0 +1,29 @@
+<div class="container product-page">
+  <a href="/collections/all" class="muted">← Back to Shop</a>
+
+  <div class="grid product-grid-2">
+    <div class="product-media">
+      <img src="{{ product.featured_image | img_url: '1200x1200' }}" alt="{{ product.title }}" />
+      <div class="purification">Purification Score: {{ product.metafields.custom.purification_score | default: '—' }}</div>
+    </div>
+
+    <div class="product-details">
+      <h1>{{ product.title }}</h1>
+      <p class="muted italic">{{ product.vendor }}</p>
+      <div class="price">{{ product.price | money }}</div>
+      <div class="description">{{ product.description }}</div>
+
+      <form method="post" action="/cart/add" id="product_form">
+        <label>Quantity</label>
+        <div class="qty">
+          <button type="button" class="qty-btn" data-action="decrement">−</button>
+          <input type="number" name="quantity" id="qty-input" value="1" min="1" />
+          <button type="button" class="qty-btn" data-action="increment">+</button>
+        </div>
+
+        <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}" />
+        <button type="submit" class="btn btn-primary">Add to cart — <span class="price-inline">{{ product.price | money }}</span></button>
+      </form>
+    </div>
+  </div>
+</div>

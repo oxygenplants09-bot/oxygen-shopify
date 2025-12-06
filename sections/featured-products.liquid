@@ -1,0 +1,25 @@
+{% assign collection_handle = section.settings.collection | default: 'frontpage' %}
+<section class="featured-products">
+  <div class="container">
+    <div class="section-head">
+      <h2>Clean Air Curated</h2>
+      <a href="/collections/all" class="view-all">View all plants →</a>
+    </div>
+
+    <div class="product-grid">
+      {% paginate collections[collection_handle].products by 12 %}
+        {% for product in collections[collection_handle].products %}
+          {% render 'product-card', product: product %}
+        {% endfor %}
+      {% endpaginate %}
+    </div>
+  </div>
+{% schema %}
+{
+  "name": "Featured products",
+  "settings": [
+    { "type": "collection", "id": "collection", "label": "Collection", "default": "frontpage" }
+  ]
+}
+{% endschema %}
+</section>
